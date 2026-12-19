@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201917">
+  <meta name="description" content="Found a House, roll five outcasts, and get ready to play Blood and Silver in the Mythic North.">
+  <title>Your first expedition · Blood and Silver</title>
+  <link rel="stylesheet" href="start.css">
+  <script defer src="start.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#prepare">Skip to the preparation guide</a>
+  <header class="cover">
+    <div class="wrap">
+      <div class="mast">
+        <a href="index.html"><span aria-hidden="true">←</span> Campaign chronicle</a>
+        <span>The Lucksmith</span>
+      </div>
+      <div class="cover-text">
+        <p class="kicker">Blood and Silver · Player guide · 0.8</p>
+        <h1>Your first expedition</h1>
+        <p class="intro">Bring one House and five outcasts to the Drowned Lion. When the party sets out, choose one or two to go in first.</p>
+        <div class="cover-links">
+          <a class="button" href="rules/Blood-and-Silver-Lite.zip" download>Get the starter pack <span>ZIP ↓</span></a>
+          <a class="text-link" href="rules/Blood-and-Silver-0.8-Players.pdf">Full player rules <span>PDF</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="Player guide" class="guide-nav">
+    <div class="wrap">
+      <a href="#prepare">Before the session</a>
+      <a href="#commands">Discord commands</a>
+      <a href="#rules">Rules &amp; sheets</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div class="prep-grid" id="prepare">
+      <section aria-labelledby="prep-title">
+        <div class="section-heading"><h2 id="prep-title">Before the session</h2></div>
+        <p class="lead">Unzip the starter pack and open <a href="rules/01-Start-Here.pdf"><i>Start Here</i></a>. It includes tables for rolling by hand. If you use Discord, run the commands in <strong>#bns-rolls</strong>.</p>
+
+        <ol class="steps">
+          <li>
+            <h3>Found your House</h3>
+            <p>Give your House a name and words to live by. Run <code>/r bnshouse</code> once. Record the shared treasury, Virtue and Taboo. Choose one boon from each row. Two copies of the same boon stack.</p>
+            <a class="step-link" href="rules/Blood-and-Silver-0.8-House-Sheet.pdf">Open the House sheet <span>PDF</span></a>
+          </li>
+          <li>
+            <h3>Roll five founders</h3>
+            <p>Use a separate sheet for each outcast. The starter pack has five copies in <strong>Founders</strong>. Roll <code>/r bnsnew</code> for each, record the six modifiers in order and both eligibility dice, then choose a class and run its command.</p>
+            <p>Every body part starts at 1 HP. Add CON to the class hit die once. Write that signed result in the first <strong>Best 4</strong> box and distribute it among the six parts as described on page 2. Save each founder by name.</p>
+            <div class="step-links"><a class="step-link" href="#commands">Find a class command</a><a class="step-link" href="rules/01-Start-Here.pdf#page=2">Founder walkthrough <span>PDF · p. 2</span></a></div>
+          </li>
+          <li>
+            <h3>Equip the expedition</h3>
+            <p>Shop from the House treasury. Put carried gear on its owner's sheet and record shared stores on the House sheet. Pick a House head, give every founder a reason they owe another, and choose who goes in first.</p>
+            <a class="step-link" href="rules/01-Start-Here.pdf#page=3">Opening market &amp; gear <span>PDF · p. 3</span></a>
+          </li>
+        </ol>
+      </section>
+
+      <aside class="prep-aside" aria-labelledby="check-title">
+        <div class="check-panel">
+          <h2 id="check-title">My preparation</h2>
+          <p id="progress-status" role="status" aria-live="polite" hidden></p>
+          <progress id="prep-progress" value="0" max="7" aria-label="Completed preparation tasks" hidden></progress>
+          <label class="check-line"><input type="checkbox" value="house" class="task"> House sheet filled in</label>
+          <fieldset class="founders">
+            <legend>Founders saved by name</legend>
+            <div class="founder-row">
+              <label><input type="checkbox" value="founder1" class="task" aria-label="Founder 1 saved"><span>1</span></label>
+              <label><input type="checkbox" value="founder2" class="task" aria-label="Founder 2 saved"><span>2</span></label>
+              <label><input type="checkbox" value="founder3" class="task" aria-label="Founder 3 saved"><span>3</span></label>
+              <label><input type="checkbox" value="founder4" class="task" aria-label="Founder 4 saved"><span>4</span></label>
+              <label><input type="checkbox" value="founder5" class="task" aria-label="Founder 5 saved"><span>5</span></label>
+            </div>
+          </fieldset>
+          <label class="check-line"><input type="checkbox" value="gear" class="task"> Gear bought and first outcasts chosen</label>
+          <p class="footnote" id="storage-note" hidden></p>
+        </div>
+        <div class="table-note">
+          <h3>Joining the table</h3>
+          <p>Join voice on Discord and open the Tavern Room in Tabletop Simulator with the group. Have your five sheets, your House sheet, and <a href="rules/02-At-the-Table.pdf"><i>At the Table</i></a> handy. The party fills out one expedition log together.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section id="commands" aria-labelledby="commands-title">
+      <div class="section-heading"><h2 id="commands-title">Discord commands</h2></div>
+      <p class="lead">Use these in <strong>#bns-rolls</strong>. They take no arguments. The pinned card is in <strong>#bns-macros</strong>.</p>
+      <div class="commands-grid">
+        <div>
+          <h3>House &amp; outcasts</h3>
+          <dl class="commands">
+            <div><dt>Found the House</dt><dd><code>/r bnshouse</code></dd></div>
+            <div><dt>Roll one outcast</dt><dd><code>/r bnsnew</code></dd></div>
+            <div><dt>New House Rank <small>Roll two boons and keep one.</small></dt><dd><code>/r bnsboon</code></dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>First level &amp; advancement</h3>
+          <dl class="commands">
+            <div><dt>Warrior</dt><dd><code>/r bnswarup</code></dd></div>
+            <div><dt>Rogue</dt><dd><code>/r bnsrogup</code></dd></div>
+            <div><dt>Ranger</dt><dd><code>/r bnsranup</code></dd></div>
+            <div><dt>Sorcerer <small>Dragon's Blood 10</small></dt><dd><code>/r bnssorup</code></dd></div>
+            <div><dt>Priest <small>Sacred Experience 10, if Priests are in play</small></dt><dd><code>/r bnspriup</code></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="macro-note">Creating a Warrior, Sorcerer, or Priest? Declare <em>pick</em> or <em>roll</em> for starting skills before running the class command. Use the creation lines and skip the even-level lines.</p>
+      <details class="forum-posts">
+        <summary>House &amp; character forum post templates</summary>
+        <p>Copy a template into a new Discord forum post, replace the brackets, and attach your sheet or portrait if you like. Save a separate character post for each outcast.</p>
+        <div class="post-grid">
+          <div><h3>House post</h3><pre data-copy-label="House post template">**House [name]** · “[House words]”
+Head: [name] · Keeper of the keys: [name]
+Virtue: [virtue] · Taboo: [taboo]
+Rank 1 · Strength 5 · Sworn 5/6 · Honor 0 · Shame 0
+Founding boon: [name] · Rank 1 boon: [name]
+Treasury: [unspent silver] sp · Shared gear: [items]
+Founders: [five names]
+First outing: [one or two names]</pre></div>
+          <div><h3>Character post</h3><pre data-copy-label="Character post template">**[Name]** · House [name] · [class] 1
+CHA [ ] · CON [ ] · DEX [ ] · INT [ ] · STR [ ] · WIS [ ]
+Dragon’s Blood [ ]/10 · Sacred Experience [ ]/10
+Best 4: [hit die + CON result] / — / — / —
+HP (current/max): Head [ ] · Chest [ ]
+L arm [ ] · R arm [ ] · L leg [ ] · R leg [ ]
+Gear: [weapon, armor, other carried gear]
+I owe [another founder] because [bond].</pre></div>
+        </div>
+      </details>
+      <p class="sr-only" id="copy-status" role="status"></p>
+    </section>
+
+    <section id="rules" aria-labelledby="rules-title">
+      <div class="section-heading"><h2 id="rules-title">Rules &amp; sheets</h2></div>
+      <div class="library">
+        <div class="library-major">
+          <a href="rules/Blood-and-Silver-0.8-Players.pdf"><span><strong>Full player rules</strong><small>The complete Blood and Silver 0.8 player edition.</small></span><b>PDF</b></a>
+          <a href="rules/02-At-the-Table.pdf"><span><strong>At the Table</strong><small>One page for combat, one for checks, class gifts and travel.</small></span><b>PDF</b></a>
+          <a href="rules/01-Start-Here.pdf"><span><strong>Start Here</strong><small>Three pages for founding, rolling outcasts and shopping.</small></span><b>PDF</b></a>
+        </div>
+        <div class="library-minor">
+          <a href="rules/Blood-and-Silver-0.8-Character-Sheet-Lite.pdf"><span><strong>Character sheet (Lite)</strong><small>One sheet per outcast.</small></span><b>PDF</b></a>
+          <a href="rules/Blood-and-Silver-0.8-House-Sheet.pdf"><span><strong>House sheet</strong><small>Roster, treasury, boons and shared stores.</small></span><b>PDF</b></a>
+          <a href="rules/Blood-and-Silver-Lite.zip" download><span><strong>Complete starter pack</strong><small>Includes five founder files and the expedition log.</small></span><b>ZIP</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="index.html">Return to the campaign chronicle</a><p>Blood and Silver is an independent production by the campaign table and is not affiliated with Esoteric Ludology. It is published under the Outcast Silver Raiders Third Party License. Outcast Silver Raiders is copyright Esoteric Ludology, LLC.</p></div></footer>
+</body>
+</html>

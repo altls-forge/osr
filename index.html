@@ -33,9 +33,14 @@ header .eyebrow { color: #e99077; margin: 40px 0 14px; }
 h1, h2 { font: 700 36px/1.13 var(--display); }
 h1 { font-size: clamp(54px, 6.5vw, 92px); max-width: 1080px; margin: 0; letter-spacing: 0; overflow-wrap: anywhere; }
 header .intro { max-width: 720px; margin: 23px 0 0; color: #e2d0c0; white-space: pre-wrap; overflow-wrap: anywhere; font: 18px/1.75 Georgia, serif; }
-.rubric { display: flex; align-items: center; gap: 12px; margin-top: 31px; max-width: 150px; color: #e87960; }
-.rubric:before, .rubric:after { content: ''; height: 1px; flex: 1; background: #a96b55; }
-.rubric span { font-size: 18px; line-height: 1; }
+.player-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; margin-top: 30px; }
+.player-actions a { display: inline-flex; align-items: center; gap: 8px; justify-content: center; min-height: 44px; font-size: 15px; font-weight: 600; }
+.player-actions a:focus-visible { outline-color: #ffb69e; }
+.start-link { padding: 9px 18px; background: #f5e5cf; color: #321e18; text-decoration: none; border-bottom: 3px solid #d96248; }
+.start-link:hover { background: #fff5e8; }
+.rule-link { color: #f7d1ba; }
+.rule-link:hover { color: #fff5e8; }
+.rule-link small { font-size: 11px; font-weight: 400; }
 main { max-width: 1360px; margin: auto; padding: 30px max(5vw, 24px) 65px; }
 .table-note { display: flex; justify-content: space-between; align-items: center; gap: 28px; border-bottom: 1px solid #a58f79; padding-bottom: 25px; }
 .table-note p { margin: 7px 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; }
@@ -92,7 +97,7 @@ footer span { max-width: 680px; }
 @media print {
   header { background: white; color: black; padding: 20px; border-top: 0; }
   header .intro, header .eyebrow, .mast .maker { color: #333; }
-  nav, .skip, .rubric { display: none; }
+  nav, .skip, .player-actions { display: none; }
   h1 { font-size: 48px; }
   main { padding: 20px; }
   .layout, .cards { display: block; }
@@ -198,7 +203,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 */
 </style></head><body><a class="skip" href="#chronicle">Skip to the chronicle</a>
-<header><div class="mast"><span class="maker">The Lucksmith</span><span>Outcast Silver Raiders</span></div><p class="eyebrow">Our campaign chronicle</p><h1>The Mythic North</h1><p class="intro">The chronicle of our Outcast Silver Raiders campaign.</p><div class="rubric" aria-hidden="true"><span>&#10022;</span></div></header>
+<header><div class="mast"><span class="maker">The Lucksmith</span><span>Outcast Silver Raiders</span></div><p class="eyebrow">Our campaign chronicle</p><h1>The Mythic North</h1><p class="intro">The chronicle of our Outcast Silver Raiders campaign.</p><div class="player-actions"><a class="start-link" href="start.html">New player guide</a><a class="rule-link" href="rules/Blood-and-Silver-0.8-Players.pdf">Blood and Silver rules <small>PDF</small></a></div></header>
 <main id="chronicle"><div class="table-note"><div><span class="eyebrow">At the table</span><p>Our next gathering is still to be arranged.</p></div><span class="eyebrow">The story belongs to the outcasts</span></div>
 <div class="layout"><nav aria-label="Chronicle sections"><span class="eyebrow index-title">In this chronicle</span><a href="#recap">Session chronicles <b>0</b></a><a href="#place">Known places <b>0</b></a><a href="#person">People we have met <b>0</b></a><a href="#lead">Rumors &amp; leads <b>0</b></a><small>A record of what we have learned. Rumors remain rumors until we discover otherwise.</small></nav><div><section class="beginning"><span class="eyebrow">Before the first expedition</span><h2>Every chronicle begins somewhere.</h2><p>Our journey has yet to begin. The places we discover, people we meet, and choices we make will find their way here.</p></section><section class="section recap" id="recap"><div class="section-head"><h2>Session chronicles</h2><small>0 entries</small></div><p class="empty">No sessions recorded yet.</p></section><section class="section place" id="place"><div class="section-head"><h2>Known places</h2><small>0 entries</small></div><p class="empty">The road ahead is still unknown.</p></section><section class="section person" id="person"><div class="section-head"><h2>People we have met</h2><small>0 entries</small></div><p class="empty">New acquaintances await.</p></section><section class="section lead" id="lead"><div class="section-head"><h2>Rumors &amp; leads</h2><small>0 entries</small></div><p class="empty">No leads recorded yet.</p></section></div></div></main>
 <footer><span>An unofficial campaign journal for Outcast Silver Raiders. Game and setting belong to their respective creators.</span><span>Snapshot: 2026-12-10 UTC</span></footer>
