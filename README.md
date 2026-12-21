@@ -7,9 +7,13 @@ The Lucksmith’s campaign in the Mythic North. The Drowned Lion opens the journ
 ## Before the first expedition
 
 1. [Found a House](https://altls-forge.github.io/osr/start.html#house) and roll [five founders](https://altls-forge.github.io/osr/start.html#character). The player pack includes five fillable files. The checklist stays in your browser.
-2. Coming from Old School Death Squad? [Compare the rules](https://altls-forge.github.io/osr/start.html#changes). For an existing 0.8 character, [convert your rolls](rules/Blood-and-Silver-0.9-Conversion.pdf).
+2. Coming from Old School Death Squad? [Compare the rules](https://altls-forge.github.io/osr/start.html#changes). Have an older 0.9 or 0.8 sheet? [Move to the five CON boxes without rerolling](rules/Blood-and-Silver-0.9-Conversion.pdf).
 3. [Copy a Discord command](https://altls-forge.github.io/osr/tools.html#commands) into #bns-rolls. Join voice and open the Tavern Room in Tabletop Simulator.
 4. Use the [combat guide](https://altls-forge.github.io/osr/start.html#combat) during play. At the end of a session use the [advancement guide](https://altls-forge.github.io/osr/start.html#level). Press / anywhere on the site to search all 22 player pages.
+
+## Odd-level CON in 0.9
+
+Roll your class Hit die at every level and keep the four highest rolls. Use a separate CON box at character levels 1, 3, 5, 7 and 9. The guides can [check your starting HP](https://altls-forge.github.io/osr/start.html#character-3), [work out an HP gain or loss](https://altls-forge.github.io/osr/start.html#level-4) and [update filled boxes after training](https://altls-forge.github.io/osr/start.html#level-5).
 
 ## The journal
 

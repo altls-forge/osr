@@ -8,7 +8,7 @@ window.BNS_CHANGES = [
   {
     title: "Allocate starting HP",
     before: "You split your Hit die roll plus CON among six body parts, each starting at 1 HP.",
-    now: "Start each part at 1 HP and apply negative CON once to the chest. If your Hit die can’t bring the chest back to 1, record a childhood death.",
+    now: "Start each part at 1 HP. Write your roll in Best 4 and CON in box 1. Distribute positive CON with the roll. Negative CON comes off the chest first. If your roll can’t bring it back to 1, record a childhood death.",
     page: 2
   },
   {
@@ -80,7 +80,7 @@ window.BNS_CHANGES = [
   {
     title: "Gain HP as you level",
     before: "You added another Hit die plus CON every level.",
-    now: "Keep the first four die rolls, then replace the lowest only if you beat it and gain the difference. Track positive CON separately, multiplying it by the number of even character levels reached.",
+    now: "Roll every level. Keep the first four rolls, then replace the lowest only if you beat it and gain the difference. At levels 1, 3, 5, 7 and 9, also apply CON, even if negative. If CON changes permanently, update all filled boxes and apply only the difference.",
     page: 19
   }
 ];

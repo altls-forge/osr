@@ -79,12 +79,13 @@ window.BNS_PATHS = [
         note: 'Use the creation lines. Save the even-level instructions for later.'
       },
       {
-        title: 'Put the Hit die into Best 4',
-        text: 'Write the die face alone in the first box. Start each part at 1 HP. Write negative CON or 0 in CON HP. Apply negative CON once to the chest. Discord’s starting chest already includes it.',
+        title: 'Fill the first Best 4 and CON boxes',
+        text: 'Record the Hit die roll by itself in Best 4. Write your CON, including its sign or a zero, in the level 1 CON box. Leave the other four CON boxes blank. Each body part starts at 1 HP.',
         page: 2,
         choices: [
-          { when: 'Chest below 1', then: 'Spend rolled points there first until it reaches 1. If you run out before then, stop. Record a childhood death without rolling a replacement.' },
-          { when: 'Chest at least 1', then: 'Divide all remaining points freely among the six parts. Write each result as both current and maximum HP.' }
+          { when: 'CON of 0 or higher', then: 'Add CON to your roll. Divide those points among the six parts.' },
+          { when: 'Negative CON', then: 'Reduce chest HP by the penalty. If you used bnsnew, use the chest HP it shows. The penalty is already included. Spend rolled points to bring the chest to 1 first, then place the rest freely.' },
+          { when: 'After allocating', then: 'Copy each total to current and maximum HP. If the chest is still below 1, record a childhood death. Do not roll a replacement.' }
         ],
         note: 'With CON −2 and a roll of 3, the chest starts at −1. Two points bring it to 1. Place the last point anywhere.'
       },
@@ -135,8 +136,8 @@ window.BNS_PATHS = [
         note: 'A Warrior 3 taking Ranger 1 becomes level 4. They gain bow training and Fieldcraft, but no starting Survival XP or extra save specialties.'
       },
       {
-        title: 'Choose an ability before rolling',
-        text: 'At even total levels, add 1 to every save and pick an eligible ability below +3 if possible. Roll the Hit die or run the class command once. At odd levels use the Hit die and skip the ability and save increases.',
+        title: 'Roll your Hit die every level',
+        text: 'Roll by hand or run your class command once. At even character levels, add 1 to every save and choose an eligible ability below +3 before rolling if possible. At odd levels, skip the ability and save increases.',
         page: 19,
         choices: [
           { when: 'Warrior', then: 'd8. Choose CON, DEX or STR.', command: '/r bnswarup' },
@@ -148,23 +149,22 @@ window.BNS_PATHS = [
         note: 'For the ability attempt, roll 1d4 minus 1d4 or use the displayed difference. Meet or beat the modifier to raise it and its save by 1.'
       },
       {
-        title: 'Update Best 4',
-        text: 'Use the raw Hit die. Put new HP on any remaining parts and raise current and maximum HP together. Leave earlier allocations in place.',
+        title: 'Update Best 4 and the CON boxes',
+        text: 'Use only the die face in Best 4. Work out how many HP the die gives you, then apply CON if this level has a box.',
         page: 19,
         choices: [
           { when: 'Levels 1–4', then: 'Fill the next empty box and gain the full roll.' },
-          { when: 'Levels 5–10', then: 'Replace the lowest roll only if the new one is higher. Gain the difference. A 7 replacing a 2 adds 5 HP.' }
-        ]
+          { when: 'Levels 5–10', then: 'Replace the lowest roll only if you beat it. A 7 replacing a 2 adds 5 HP. A tie or lower roll adds 0.' },
+          { when: 'Levels 1, 3, 5, 7 and 9', then: 'Write your CON in the new box. Add that signed number to the HP from the die, even if the die gave you 0.' },
+          { when: 'Apply the total once', then: 'Include any change from step 5. Divide the net gain or loss among remaining parts and adjust current and maximum HP together. Check injuries after a loss. Only at creation must a penalty go to the chest.' }
+        ],
+        note: 'At level 5, your new roll ties your lowest die. With CON −2, write −2 in the level 5 box and lose 2 HP.'
       },
       {
-        title: 'Recalculate CON HP',
-        text: 'Use your final CON at every level and after any permanent change. Apply only the difference to current and maximum HP. Undo the old adjustment first if you cross zero.',
+        title: 'If CON changes permanently',
+        text: 'Whenever training, an ability roll or another permanent effect changes CON, update every filled box. Count only the difference per box. At level-up, combine this with step 4. Between levels, adjust current and maximum HP immediately.',
         page: 19,
-        choices: [
-          { when: 'Positive CON', then: 'Multiply CON by the number of even levels reached. Place gains freely. Track where they went so you can reverse them if the bonus falls.' },
-          { when: 'Zero or negative CON', then: 'Zero gives 0. Negative CON applies once to the chest. Improving from −1 to 0 restores 1 chest HP.' }
-        ],
-        note: 'At level 6, CON +2 gives 6 HP total. If you previously had 3 CON HP, place just 3 more.'
+        note: 'At level 6, improving CON from +1 to +2 changes three boxes (1, 3 and 5). Gain 1 HP per box, for 3 extra HP.'
       },
       {
         title: 'Update character and House',

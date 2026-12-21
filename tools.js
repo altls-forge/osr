@@ -1,7 +1,7 @@
 'use strict';
 const files={
  sheets:['Fillable sheets',[
-  ['Character sheet · Lite','One page per outcast. Start with five copies.',BNS+'Character-Sheet-Lite.pdf'],
+  ['Character sheet · Lite','One page per outcast with four Hit dice and five CON boxes. Start with five copies.',BNS+'Character-Sheet-Lite.pdf'],
   ['House sheet','One roster and one roll of the fallen.',BNS+'House-Sheet.pdf'],
   ['Character sheet · full','Three pages with space for gifts, magic and advancement.',BNS+'Character-Sheet.pdf'],
   ['Expedition log','One log per party for watches, supplies and shares.',BNS+'Expedition-Log.pdf']
@@ -10,8 +10,8 @@ const files={
   ['Player edition','Complete 0.9 rules with clickable contents.',BNS+'Players.pdf'],
   ['Start here','Three pages for the House, founders and market.','rules/01-Start-Here.pdf'],
   ['At the table','Two pages for combat, checks, class gifts and the road.','rules/02-At-the-Table.pdf'],
-  ['Gain a level','One page covering thresholds, class bonuses and Best 4.',BNS+'Level-Up.pdf'],
-  ['Bring your founders into 0.9','Transfer existing rolls and gear from 0.8.',BNS+'Conversion.pdf'],
+  ['Gain a level','Check XP, class bonuses, Best 4 and odd-level CON.',BNS+'Level-Up.pdf'],
+  ['Move to the five CON boxes','Keep existing rolls, wounds and gear from 0.8 or the original 0.9.',BNS+'Conversion.pdf'],
   ['Discord command cards','Keep these handy for creation and advancement.','rules/DiceParser-Commands.txt']
  ]]
 };
@@ -25,7 +25,8 @@ const rolls=[
 ];
 $('#commands').innerHTML=`<h2>Discord rolls</h2><p>Copy a command into <strong>#bns-rolls</strong>. Each takes no arguments. Use one class command at creation and again whenever you advance that class.</p><div class="grid2">
 ${rolls.map(([title,cmd])=>`<div class="roll"><span>${title}</span>${command('/r '+cmd)}</div>`).join('')}</div>
-<p class="note">For a new Warrior, Sorcerer or Priest, announce “pick” or “roll” for starting skills before the command. At even levels, choose your ability before rolling. Skip all creation awards when adding a class.</p>`;
+<p class="note">For a new Warrior, Sorcerer or Priest, announce “pick” or “roll” for starting skills before the command. At even levels, choose your ability before rolling. Skip all creation awards when adding a class.</p>
+<p>Use the die face alone for Best 4. Fill a CON box at levels 1, 3, 5, 7 and 9. At creation, <code>bnsnew</code> already includes negative CON in the chest. <a href="start.html#character-3">Check starting HP</a> or <a href="start.html#level-4">work out a level change</a>.</p>`;
 const posts=[
  ['House',`**House [name]** · “[words]”
 Head [name] · Keeper of the keys [name]
@@ -40,11 +41,12 @@ First party [one or two names]`],
 CHA [ ] · CON [ ] · DEX [ ] · INT [ ] · STR [ ] · WIS [ ]
 Dragon’s Blood [ ]/10 · Sacred Experience [ ]/10
 Best 4 [die face only] / — / — / —
-CON HP [negative CON or 0] · XP 0 / 1,000
+CON HP · 1 [CON] · 3 [ ] · 5 [ ] · 7 [ ] · 9 [ ]
+XP 0 / 1,000
 HP now/max · Head [ ] · Chest [ ]
 L arm [ ] · R arm [ ] · L leg [ ] · R leg [ ]
 Gear [weapons, armor and other items]
 I owe [another founder] because [bond].`]
 ];
-$('#templates').innerHTML=`<h2>Forum templates</h2><p>Replace the brackets in Discord. Make one post for your House and a separate one for each outcast.</p><div class="grid2">${posts.map(([title,s],i)=>`<section><div class="heading"><h3>${title}</h3><button class="copy" data-copy="post${i}">Copy ${title.toLowerCase()} ${icon('copy',15)}</button></div><pre id="post${i}">${esc(s)}</pre></section>`).join('')}</div>`;
+$('#templates').innerHTML=`<h2>Forum templates</h2><p>Make one post for your House and a separate one for each outcast. Replace the brackets in Discord. Fill only the first CON box at creation.</p><div class="grid2">${posts.map(([title,s],i)=>`<section><div class="heading"><h3>${title}</h3><button class="copy" data-copy="post${i}">Copy ${title.toLowerCase()} ${icon('copy',15)}</button></div><pre id="post${i}">${esc(s)}</pre></section>`).join('')}</div>`;
 if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();

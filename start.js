@@ -44,7 +44,7 @@ function pathStep(s,i,id){
 }
 function comparePage(){
  return `<header class="block"><div class="eyebrow">For returning players</div><h2>From Old School Death Squad</h2><p class="lead">You still defend your outcast, roll for location and watch your armor wear away. Here’s what to do differently at the table.</p>
- <p>Already rolled for the Mythic North? <a href="${BNS}Conversion.pdf">Convert your 0.8 characters without rerolling ↗</a></p></header>
+ <p>Already rolled in 0.8 or the original 0.9? <a href="${BNS}Conversion.pdf">Move to the five CON boxes without rerolling ↗</a></p></header>
  <div class="comparison"><div class="comphead"><span>At the table</span><span>Old School Death Squad</span><span>Blood and Silver 0.9</span></div>
  ${window.BNS_CHANGES.map(x=>`<article><div><h3>${esc(x.title)}</h3>${folioLink(x.page)}</div><p><b>Old School Death Squad</b>${esc(x.before)}</p><p><b>Blood and Silver 0.9</b>${esc(x.now)}</p></article>`).join('')}</div>
  <a class="btn red" href="#house">Found a House ${icon('arrow')}</a>`;
@@ -72,7 +72,7 @@ function guide(jump){
     ${rolling?checklist():''}
     <section class="side-links"><h3>Keep handy</h3>${resources[id].map(([title,url])=>`<a href="${url}">${icon('file',18)}<span>${title}</span>${icon('next',15)}</a>`).join('')}</section>
     <div class="note">${rolling?'Roll by hand or click any command to copy it into #bns-rolls. Bring your sheets to Discord voice and the Tavern Room in Tabletop Simulator.':'The page numbers beside each step open the full rule. Press / to search from anywhere.'}</div>
-    ${rolling?`<a class="small" href="${BNS}Conversion.pdf">Already rolled in 0.8? Convert your sheets ↗</a>`:''}
+    ${rolling||id==='level'?`<a class="small" href="${BNS}Conversion.pdf">Old 0.8 or 0.9 sheet? Update your HP without rerolling ↗</a>`:''}
    </aside></div>`;
   if(rolling)progress();
  }
