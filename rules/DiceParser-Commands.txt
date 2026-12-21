@@ -1,0 +1,47 @@
+**BLOOD AND SILVER 0.9  •  Discord rolls**
+Use #bns-rolls. Each command takes no arguments.
+
+**House**
+`/r bnshouse` once per House. Record one shared treasury (5d10 × 30 sp). Use the rolled Virtue and Taboo or write your own. Keep one boon per row, including duplicates. Passive bonuses stack. Spend at most one use of a given boon per roll.
+`/r bnsboon` for a new Rank. Keep one. Restore a dormant boon when regaining a Rank.
+
+**Founders**
+`/r bnsnew` once per founder. Copy all six modifiers and both d10s in order. Make five founders. Keep the results. Choose a class and run its command once per founder.
+
+`/r bnswarup`   Warrior
+`/r bnsrogup`   Rogue
+`/r bnsranup`   Ranger (optional)
+`/r bnssorup`   Sorcerer with Dragon’s Blood 10
+`/r bnspriup`   Priest (optional) with Sacred Experience 10
+
+**Creation only**
+Warriors, Sorcerers and Priests declare **pick or roll** before the class command. Pick two different skills for 2 XP each, or use the rolled skills in order for 2 then 4 XP. Add duplicates. Apply any named starting skill awards too. Copy each ability to its save. Add 1 to each of the two class saves.
+
+**Starting HP**
+Write the Hit die by itself in Best 4. Start each part at 1 HP. Negative CON reduces the chest once. The chest shown by `bnsnew` already includes that penalty. Record negative CON or 0 in the CON HP box. Positive CON first helps at level 2. Spend the roll to bring the chest to 1 first, then place the rest freely. Record the result as current and maximum HP.
+
+With CON −2, the chest starts at −1. A roll of 3 puts 2 into the chest and leaves 1 to place. Write 3 in Best 4.
+
+A chest below 1 after allocation means death in childhood. Record the name among the fallen. No replacement. Recheck House Strength, Rank and active boons.
+
+─────────────────────────────────
+
+**BLOOD AND SILVER 0.9  •  Level up**
+Take one earned level at session end or next session’s start. Keep excess XP. Use the command for the class you advance, even on entering a new one. Skip **Creation only**.
+
+**Total character level**
+At even levels, choose an eligible ability below +3 before rolling if possible. Add 1 to all saves. If the displayed d4 difference meets or beats the chosen modifier, raise it and its save by 1. At odd levels, skip both changes.
+
+**Best 4** uses die faces only. At levels 1–4, keep the whole roll. At 5+, replace the lowest only if higher and gain the difference. Divide new HP among remaining parts.
+
+**CON** stays separate. Negative CON applies once to the chest. Positive CON gives its value times the number of even levels reached, to place freely. Recalculate at each level and on any permanent change. Note where you put the bonus and reverse those placements if it falls. Apply only the difference to current and maximum HP. Going from −1 to 0 restores 1 chest HP. Training from +1 to +2 while already at level 6 adds 3 HP.
+
+**Class level**
+Keep the highest base attack (BA). Starting practice and save bonuses apply only at creation.
+**Warrior** BA +2, then +1 each level. Extra Battle Intuition use at 3 and 7.
+**Rogue** BA +1. After creation, spend 4 skill XP per Rogue level, including a new Rogue 1. +1 session Luck per even Rogue level.
+**Ranger (optional)** BA +1. Add Ranger level to hit with traditional bows. Gain a shot at 3, 7 and 10 and a Fieldcraft reroll at 4, 7 and 10.
+**Sorcerer** BA +1. Potency up to Sorcerer level + 3. One cast per round including Aid. No watch limit. Pay from one body part.
+**Priest (optional)** BA +0. +1 BA at 2, 6 and 9. Prayers per day equal Priest level.
+
+Rogue, Ranger and Sorcerer gain +1 BA at 4 and 8. At 3, 6 and 9 each class except Rogue gives 2 XP in one skill. Rangers choose Climbing, First Aid, Search, Stealth or Survival.

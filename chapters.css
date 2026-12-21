@@ -1,0 +1,134 @@
+/* Body text for the 22 player folios. Styles intentionally stay inside the reader. */
+.folio {
+  min-width: 0;
+  max-width: 100%;
+  color: var(--ink);
+  font: 1.1rem/1.62 var(--serif);
+  font-variant-numeric: lining-nums;
+  overflow-wrap: break-word;
+}
+.folio > :first-child { margin-top: 0; }
+.folio > :last-child { margin-bottom: 0; }
+.folio p { margin: .8em 0; line-height: inherit; font-size: inherit; color: inherit; }
+.folio h3 {
+  color: var(--ink);
+  font: 700 1.35em/1.25 var(--serif);
+  margin: 1.4em 0 .52em;
+  text-wrap: balance;
+  break-after: avoid;
+}
+.folio a {
+  color: var(--red);
+  text-decoration: underline;
+  text-decoration-thickness: .05em;
+  text-underline-offset: .15em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.folio a:hover { text-decoration-thickness: .12em; }
+.folio :is(a,.rule-scroll):focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.folio var { font-style: normal; }
+.folio ul, .folio ol { padding-inline-start: 1.45em; margin: .95em 0; }
+.folio ol { list-style: decimal outside; }
+.folio ul { list-style: disc outside; }
+.folio li { padding-inline-start: .25em; }
+.folio li + li { margin-top: .65em; }
+.folio li::marker { font-weight: 700; color: var(--red); }
+.folio dl { margin: .9em 0; }
+.folio dl > div + div { margin-top: .55em; }
+.folio dt, .folio dd { display: inline; margin: 0; }
+.folio dt { font-weight: 700; }
+.folio .rule-note {
+  --rule-accent: var(--teal);
+  margin: 1.2em 0;
+  border-inline-start: 3px solid var(--rule-accent);
+  background: rgba(40,88,76,.06);
+  padding: .85em 1.1em;
+  font-size: .96em;
+  break-inside: avoid;
+}
+.folio .rule-remember { --rule-accent: var(--red); background: rgba(143,44,34,.06); }
+.folio .rule-kicker {
+  display: block;
+  color: var(--rule-accent);
+  font: 750 .72rem/1.35 var(--sans);
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  margin-bottom: .35em;
+}
+.folio .rule-note p { margin: 0; }
+.folio .rule-source { color: var(--muted); font: .84rem/1.55 var(--sans); }
+.folio .rule-formula, .folio .rule-stats {
+  border-block: 1px solid var(--line);
+  padding: .7em 0;
+  font: .93rem/1.5 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.folio .rule-stats { display: flex; gap: .3em 1.3em; flex-wrap: wrap; }
+.folio .rule-stats strong { color: var(--red); }
+.folio .rule-scroll {
+  margin: 1.1em 0;
+  overflow-x: auto;
+  max-width: 100%;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted) transparent;
+}
+.folio table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: start;
+  border-block: 1px solid var(--line);
+  color: var(--ink);
+  font: .92rem/1.46 var(--sans);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+}
+.folio th, .folio td {
+  padding: .61em .75em;
+  text-align: start;
+  vertical-align: top;
+}
+.folio thead th { font-size: .93em; color: var(--ink); vertical-align: bottom; background: rgba(96,65,37,.10); }
+.folio tbody th { font-weight: 650; }
+.folio tbody tr:nth-child(even) { background: rgba(96,65,37,.045); }
+.folio tbody tr + tr > * { border-top: 1px solid var(--line); }
+.folio .table-market table { min-width: 33em; }
+.folio .table-market :is(th,td):is(:nth-child(2),:nth-child(3)) { white-space: nowrap; }
+.folio .table-market th:first-child { width: 24%; }
+.folio .table-virtues table { min-width: 36em; }
+.folio .table-skills table { min-width: 40em; }
+.folio :is(.table-virtues,.table-skills) :is(th,td):nth-child(4),
+.folio .table-levels :is(th,td):nth-child(3) { border-inline-start: 1px solid var(--line); }
+.folio :is(.table-practice,.table-abilities,.table-overage,.table-con) :is(th,td):not(:first-child) {
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.folio :is(.table-armor,.table-refitting,.table-advancement,.table-overage,.table-con,.table-practice) th:first-child {
+  min-width: 6.5em;
+}
+.folio .table-advancement table { min-width: 25em; }
+.folio :is(.table-armor,.table-refitting,.table-abilities,.table-overage,.table-con,.table-practice,.table-advancement) th:first-child {
+  position: sticky;
+  left: 0;
+  background-color: var(--paper);
+  border-inline-end: 1px solid var(--line);
+}
+.folio :is(.table-armor,.table-refitting,.table-abilities,.table-overage,.table-con,.table-practice,.table-advancement) thead th:first-child {
+  background-image: linear-gradient(rgba(96,65,37,.1),rgba(96,65,37,.1));
+}
+@media (max-width: 600px) {
+  .folio { font-size: 1.05rem; }
+  .folio h3 { font-size: 1.22em; }
+  .folio .rule-note { padding: .85em .9em; }
+  .folio th, .folio td { padding: .52em .48em; }
+  .folio table { font-size: .87rem; }
+}
+@media print {
+  .folio .rule-scroll { overflow: visible; }
+  .folio .rule-scroll table { min-width: 0; font-size: 9pt; }
+  .folio tr { break-inside: avoid; }
+  .folio .rule-scroll th:first-child { position: static; }
+}

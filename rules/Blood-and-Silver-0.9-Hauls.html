@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How much silver can we carry? · Blood and Silver 0.9</title>
+<style>
+:root{color-scheme:light;--ink:#29211d;--red:#812e27;--teal:#20564f;--muted:#675d54;--paper:#fcf9f1;--rule:#c9bdad;--tint:#ede6db;--shade:#e6ede7}
+*{box-sizing:border-box}html{font-size:17px}body{margin:0;background:#ede8de;color:var(--ink);font:1rem/1.4 Calibri,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1040px;margin:clamp(0px,2vw,26px) auto;background:var(--paper);padding:clamp(16px,4vw,44px);border-top:5px solid var(--red);box-shadow:0 4px 24px #39261712}p,h1,h2,h3{margin:0}h1,h2,h3,.numeral,.big{font-family:Georgia,serif}h1{font-size:clamp(1.65rem,4vw,2.25rem);line-height:1.12;letter-spacing:-.035em}h2{font-size:1.24rem;line-height:1.22;color:var(--red)}h3{font-size:1rem}.mast,.row,.legend,.heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.mast,.eyebrow,.readout dt,footer{font-weight:700;font-size:.74rem;letter-spacing:.088em;text-transform:uppercase}.mast{color:var(--red);border-bottom:1px solid var(--ink);padding-bottom:8px}.mast span+span{text-align:right}.heading{justify-content:flex-start;padding:20px 0 23px;gap:20px}.heading svg{flex:none;width:83px;height:auto}.heading p{margin-top:7px;color:var(--muted);font-size:1rem;max-width:74ch}
+.content{display:grid;grid-template-columns:minmax(278px,34fr) minmax(0,61fr);gap:clamp(18px,3vw,36px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+form,article{padding:20px 0}form{padding-right:clamp(18px,3vw,36px);border-right:1px solid var(--rule)}button,input,select{font:inherit;color:var(--ink)}button,input[type=number],select{background:#fffdf7;border:1px solid #a79a88;border-radius:3px;padding:6px 9px;min-height:37px}select,input[type=number]{font-weight:700;width:100%;display:block;margin-top:4px}button{cursor:pointer;font-size:.88rem;font-weight:700;min-height:32px;color:var(--teal)}button:hover{border-color:var(--teal);background:var(--shade)}:focus-visible{outline:3px solid #875917;outline-offset:2px}input[type=checkbox]{margin:0;width:19px;height:19px;accent-color:var(--teal)}label{font-weight:700;font-size:.92rem;display:block}.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px 14px;margin-top:16px}.wide{grid-column:1/-1}.box{display:flex;align-items:center;gap:9px;cursor:pointer}.hint,.note,small{display:block;color:var(--muted);font-size:.87rem;font-weight:400;line-height:1.35}.hint{margin-top:4px}.choices{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:16px}.choices button{padding:4px 11px}.choices span{color:var(--muted);font-size:.85rem;margin-right:3px}.choices button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+#summary{font-size:1.02rem;margin-top:6px}.readout{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:15px 0;margin:10px 0 15px;border-bottom:1px solid var(--rule);border-top:1px solid var(--rule)}.readout div+div{border-left:1px solid var(--rule);padding-left:13px}.readout dt{letter-spacing:.04em;color:var(--muted)}dd{margin:4px 0 0}.big{font-size:clamp(1.25rem,2.5vw,1.73rem);color:var(--teal);font-weight:700;letter-spacing:-.035em;overflow-wrap:anywhere}.short{color:var(--red)}.legend{margin-top:11px;font-size:.9rem}.legend b{white-space:nowrap}.bar{margin:4px 0;height:14px;display:flex;background:var(--tint);overflow:hidden;position:relative}.base{background:#766356}.boost{background:var(--teal);background-image:repeating-linear-gradient(120deg,transparent 0px,transparent 5px,#ffffff26 5px,#ffffff26 7px)}.key{font-size:.81rem;color:var(--muted);margin-top:7px;display:flex;flex-wrap:wrap;gap:5px 17px}.key i{display:inline-block;width:13px;height:9px;margin-right:5px}.recommend{margin:16px 0 7px;padding:11px 14px;background:var(--shade);border-left:3px solid var(--teal);line-height:1.34}.recommend strong{display:block;font-family:Georgia,serif;line-height:1.28;color:var(--teal);margin-bottom:5px}.recommend span{font-size:.94rem}.recommend.warn{border-left-color:var(--red);background:#f6e9e2}.recommend.warn strong{color:var(--red)}
+#extra{margin:0;padding:17px 0;display:grid;grid-template-columns:1fr 1.7fr;align-items:center;gap:15px;border-bottom:1px solid var(--rule)}#extra h2{font-size:1.09rem}#extra .note{margin-top:4px}#heavy{font-size:.98rem}details{margin-top:14px;font-size:.93rem}summary{cursor:pointer;color:var(--teal);font-weight:700}details p{margin-top:8px}footer{display:flex;justify-content:space-between;gap:15px;color:var(--muted);margin-top:19px;font-size:.68rem}footer span+span{text-align:right}
+[hidden]{display:none!important}#error{color:var(--red);padding:13px 0}input:invalid{border-color:var(--red)}
+@media(max-width:780px){html{font-size:16px}main{margin:0 auto}.content{grid-template-columns:1fr;gap:0}form{border-right:none;border-bottom:1px solid var(--rule);padding:16px 0}.fields{grid-template-columns:repeat(4,1fr);gap:10px}.wide{grid-column:span 2}.box{align-self:center}.choices{margin-top:12px}.heading svg{width:65px}#extra{grid-template-columns:1fr;gap:8px}}
+@media(max-width:560px){.heading svg{display:none}.heading{padding:15px 0}.fields{grid-template-columns:1fr 1fr}.box,.gear{grid-column:1/-1}.money{grid-column:span 1}.readout{gap:4px}.readout div+div{padding-left:7px}.readout dt{font-size:.7rem}.mast{font-size:.67rem}.big{font-size:1.35rem}.legend{font-size:.87rem;gap:5px}.choices{gap:6px}}
+@media print{html{font-size:13px}body,main{background:white;box-shadow:none;margin:0;padding:8px}button,.choices{display:none}.bar,.recommend{-webkit-print-color-adjust:exact;print-color-adjust:exact}.content{grid-template-columns:32fr 60fr}main{max-width:none}.heading{padding:10px 0}.fields{grid-template-columns:1fr 1fr}}
+form,article,.fields,label,select,input[type=number],.readout>div{min-width:0}
+@media(max-width:780px){.content{grid-template-columns:minmax(0,1fr)}.fields{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="mast"><span>Blood and Silver</span><span>Mythic North &nbsp; / &nbsp; Version 0.9</span></div>
+<div class="heading">
+<svg aria-hidden="true" viewBox="0 0 104 95" fill="none" stroke="#302722" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#ded1b6" d="M30 25 22 7l11 3 9-6 8 6 13-4-8 18c6 8 22 19 23 38 1 14-8 23-20 24L23 86C8 83 3 75 6 60c2-12 13-24 24-35Z"/>
+<path fill="#812e27" d="m28 21 29-1 2 7-31 1Z"/>
+<path d="M38 20l-4-9m13 9 2-7M20 52l13-23M9 64c4-10 10-18 16-24m-4 30c-1-11 5-24 14-36m14-5c7 6 10 13 12 17M16 77l6 5m1-6 9 9m0-7 8 7m3-6 7 6M53 25q42-14 23 12-5 7-20-12m1-1q15 17 19 29"/>
+<g fill="#eae5da"><path d="M56 62v21c0 9 38 9 38 0V62"/><ellipse cx="75" cy="62" rx="19" ry="6"/><ellipse cx="75" cy="62" rx="10" ry="2" stroke-width="1"/><path d="M56 68c0 9 38 9 38 0m-38 7c0 9 38 9 38 0"/><ellipse cx="47" cy="80" rx="12" ry="12"/><path d="m47 72 5 8-5 8-5-8Z" fill="#812e27"/></g>
+</svg>
+<div><h1>How much silver can we carry?</h1><p>One slot holds 100 loose coins or a purse of up to 200. Even an empty purse takes a full slot.</p></div></div>
+</header>
+<div class="content">
+<form id="settings" autocomplete="off">
+<div class="row"><h2>Pack the party</h2><button type="reset">Reset</button></div>
+<div class="fields">
+<label>Raiders<input id="n" type="number" value="5" min="1" max="999" inputmode="numeric" required></label>
+<label>STR per raider<select id="str"><option value="-3">−3</option><option value="-2">−2</option><option value="-1">−1</option><option value="0" selected>0</option><option value="1">+1</option><option value="2">+2</option><option value="3">+3</option></select></label>
+<label class="box wide"><input type="checkbox" id="pack" checked>Wear a backpack (+4 slots)</label>
+<label class="gear wide">Gear slots used per raider<input id="gear" type="number" min="1" max="999" value="8" required inputmode="numeric" aria-describedby="gearhelp"><span class="hint" id="gearhelp">Include the pack and all other gear. Exclude purses and coins. Changing the pack adjusts gear by one.</span></label>
+<label class="money wide">Purses available<input id="p" type="number" min="0" max="999999" value="25" required inputmode="numeric"><span class="hint">Each founder starts with one. The party can borrow extras or buy them for 10 sp each.</span></label>
+<label class="money wide">Silver found (sp)<input id="haul" type="number" min="0" max="999999999" value="5000" required inputmode="numeric"><span class="hint">Total silver coins in the haul.</span></label>
+</div>
+<div class="choices"><span>Party size</span><button type="button" data-n="5">5</button><button type="button" data-n="10">10</button><button type="button" data-n="25">25</button></div>
+</form>
+<article>
+<h2>At normal speed</h2>
+<noscript>Enable JavaScript to calculate a haul. Add 100 coins for every available coin slot, then add 100 more for each slot holding a purse.</noscript>
+<p id="error" role="alert" hidden></p>
+<div id="results" hidden>
+<p id="summary"></p>
+<div aria-live="polite" aria-atomic="true">
+<dl class="readout">
+<div><dt>Carried (sp)</dt><dd class="big" id="carried"></dd></div>
+<div><dt>Left behind (sp)</dt><dd class="big" id="left"></dd></div>
+<div><dt>XP each</dt><dd class="big" id="xp"></dd></div>
+</dl>
+</div>
+<h3>Party capacity in silver coins</h3>
+<div class="legend"><span>All loose</span><b id="loose"></b></div>
+<div class="bar" aria-hidden="true"><span class="base" id="b0"></span></div>
+<div class="legend"><span id="withLabel"></span><b id="max"></b></div>
+<div class="bar" aria-hidden="true"><span class="base" id="b1"></span><span class="boost" id="plus1"></span></div>
+<div class="legend"><span id="allLabel"></span><b id="all"></b></div>
+<div class="bar" aria-hidden="true"><span class="base" id="b2"></span><span class="boost" id="plus2"></span></div>
+<div class="key"><span><i class="base"></i>Loose capacity</span><span><i class="boost"></i>Extra room from purses</span></div>
+<div class="recommend" id="rec"><strong id="advice"></strong><span id="why"></span></div>
+<span class="note" id="actual"></span>
+</div>
+</article>
+</div>
+<section id="extra" hidden>
+<div><h2>If the party overloads</h2><p class="note">Up to double normal slots. Half speed, −4 to rolls and double food and water.</p></div>
+<div><p id="heavy"></p><p id="weight" class="note"></p></div>
+</section>
+<details><summary>How the count works</summary>
+<p>Each raider has 10 + STR slots, plus four with a worn backpack. The pack itself uses one slot. The example uses a pack, bedroll, cooking kit, preserved food, water, sword, shield and worn leather. Gear and strength are the same for each raider.</p>
+<p>Subtract gear slots from capacity. Pool the remaining slots and distribute the purses among raiders. Each purse adds 100 coins of capacity over the loose coins that could fill that slot. Purses used on the way out still take one slot each. Leave surplus purses behind. The bars compare hauling limits, even when the treasure is smaller.</p>
+<p>Assume all carriers earned equal shares of this silver and all return safely to camp or town by session end. Divide recovered silver by the number of earners, rounding XP down. Keep every coin as cash. House coffers at home have no limit. Only coins carried on the journey use inventory slots.</p>
+</details>
+<footer><span>House coffers at home are unlimited</span><span>One trip · Equal gear · Silver only</span></footer>
+</main>
+<script>
+"use strict";
+function capacity(n,str,pack,gear,p,haul,mult=1){
+ const per=(10+str+(pack?4:0))*mult,free=per-gear,slots=Math.max(0,free)*n;
+ const fit=Math.min(p,slots),loose=100*slots,max=loose+100*fit,all=2*loose;
+ const need=Math.max(0,Math.ceil(haul/100)-slots),cash=Math.min(max,haul);
+ return {per,free,slots,fit,loose,max,all,need,cash,left:haul-cash,xp:Math.floor(cash/n)};
+}
+const $=id=>document.getElementById(id), fmt=v=>v.toLocaleString('en-US');
+function show(id,value){$(id).textContent=typeof value==='number'?fmt(value):value}
+function count(num,word){return fmt(num)+' '+word+(num===1?'':'s')}
+function bar(id,num,den){$(id).style.width=(den?100*num/den:0)+'%'}
+function update(){
+ const n=Number($('n').value),str=Number($('str').value),pack=$('pack').checked,gear=Number($('gear').value),p=Number($('p').value),haul=Number($('haul').value);
+ document.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',String(n===Number(b.dataset.n))));
+ const ok=$('settings').checkValidity();
+ $('error').hidden=ok; $('extra').hidden=!ok; $('results').hidden=!ok;
+ if(!ok){show('error','Use whole numbers in each field. Include at least one raider and count the pack itself when worn.');return}
+ const a=capacity(n,str,pack,gear,p,haul),b=capacity(n,str,pack,gear,p,haul,2);
+ show('summary',a.free<0?'Gear alone exceeds the normal limit of '+a.per+' slots per raider.':a.per+' slots − '+gear+' gear = '+count(a.free,'coin slot')+' each. The party has '+count(a.slots,'coin slot')+'.');
+ show('carried',a.cash);show('left',a.left);show('xp',a.xp);
+ $('left').classList.toggle('short',a.left>0);
+ show('loose',a.loose);show('max',a.max);show('all',a.all);
+ show('withLabel','With '+count(a.fit,'purse')+' from the party');
+ show('allLabel','Every coin slot filled ('+count(a.slots,'purse')+')');
+ bar('b0',a.loose,a.all);bar('b1',a.loose,a.all);bar('plus1',a.fit*100,a.all);bar('b2',a.loose,a.all);bar('plus2',a.loose,a.all);
+ $('rec').classList.toggle('warn',a.left>0||a.free<0);
+ let advice,why;
+ if(a.free<0){advice='Reduce gear to travel at normal speed.';why='Remove at least '+count(-a.free,'slot')+' of gear per raider before loading any coins.'}
+ else if(haul>a.all){advice='Even a purse in every slot falls short.';why='With '+count(a.slots,'purse')+', leave '+fmt(haul-a.all)+' sp for a second trip or free up more slots.'}
+ else if(a.need>p){advice='Bring '+count(a.need-p,'more purse')+' to carry it all.';why='The minimum is '+count(a.need,'purse')+' for this party. You have '+fmt(p)+'.'}
+ else if(!a.need){advice='The whole haul fits loose.';why='No purses needed. Fill '+count(Math.ceil(haul/100),'slot')+' with loose silver.'}
+ else{
+  advice='Bring at least '+count(a.need,'purse')+' to carry it all.';
+  const used=Math.min(haul,a.need*200),remain=haul-used;
+  why='Put '+fmt(used)+' sp in those purses'+(remain?' and '+fmt(remain)+' sp in '+count(Math.ceil(remain/100),'loose slot'):'')+'.'+(p>a.need?' Leave '+count(p-a.need,'spare purse')+' at home.':'');
+ }
+ show('advice',advice);show('why',why);
+ show('actual',a.free<0?'XP assumes a safe return for all earners.':'After reaching safe camp or town, divide '+fmt(a.cash)+' recovered sp among '+count(n,'earner')+' for XP. Record the haul at session end.'+(a.cash%n?' Round XP down.':''));
+ if(b.free<0){show('heavy','Gear alone exceeds the hard limit of '+b.per+' slots per raider.');show('weight','Remove '+count(-b.free,'slot')+' of gear per raider to travel.');return}
+ show('heavy',fmt(b.max)+' sp capacity with '+count(b.fit,'purse')+'. Carry '+fmt(b.cash)+' sp for '+fmt(b.xp)+' XP each. Leave '+fmt(b.left)+' sp behind.');
+ show('weight',count(b.slots,'coin slot')+' at most. '+(b.left?'Available purses and gear limit this load.':b.need?'Minimum of '+count(b.need,'purse')+' to carry this haul at this limit.':'All the silver fits loose at this limit.'));
+}
+$('settings').addEventListener('input',ev=>{
+ if(ev.target.id==='pack'){
+  const worn=$('pack').checked;
+  $('gear').min=worn?'1':'0';
+  if($('gear').value!=='')$('gear').value=Math.max(0,Number($('gear').value)+(worn?1:-1));
+ }
+ update()
+});
+$('settings').addEventListener('submit',e=>e.preventDefault());
+$('settings').addEventListener('reset',()=>{ $('gear').min='1'; setTimeout(update,0) });
+document.querySelectorAll('[data-n]').forEach(b=>b.addEventListener('click',()=>{$('n').value=b.dataset.n;update()}));
+update();
+</script>
+</body>
+</html>

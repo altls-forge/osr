@@ -1,32 +1,22 @@
-# The Lucksmith — Outcast Silver Raiders
+# Blood and Silver 0.9
 
-Open `index.html` for the public campaign chronicle. **New player guide** leads to `start.html`, and **Blood and Silver rules** opens the full player edition. The published handouts live under `rules/`. The site runs as static files on GitHub Pages.
+[Open the campaign](https://altls-forge.github.io/osr/) · [Start here](https://altls-forge.github.io/osr/start.html) · [Player rulebook](https://altls-forge.github.io/osr/rules.html) · [Sheets and tools](https://altls-forge.github.io/osr/tools.html)
 
-## Live campaign site
+The Lucksmith’s campaign in the Mythic North. The Drowned Lion opens the journal. Sessions, people, places and leads appear as the party learns about them.
 
-- Player site: https://altls-forge.github.io/osr/
-- Repository: https://github.com/altls-forge/osr
-- Publishing source: `main` branch, repository root.
+## Before the first expedition
 
-A commit to `main` triggers a Pages deployment. Check **Actions** for its result and verify the live page after each update.
+1. [Found a House](https://altls-forge.github.io/osr/start.html#house) and roll [five founders](https://altls-forge.github.io/osr/start.html#character). The player pack includes five fillable files. The checklist stays in your browser.
+2. Coming from Old School Death Squad? [Compare the rules](https://altls-forge.github.io/osr/start.html#changes). For an existing 0.8 character, [convert your rolls](rules/Blood-and-Silver-0.9-Conversion.pdf).
+3. [Copy a Discord command](https://altls-forge.github.io/osr/tools.html#commands) into #bns-rolls. Join voice and open the Tavern Room in Tabletop Simulator.
+4. Use the [combat guide](https://altls-forge.github.io/osr/start.html#combat) during play. At the end of a session use the [advancement guide](https://altls-forge.github.io/osr/start.html#level). Press / anywhere on the site to search all 22 player pages.
 
-GitHub Pages serves static files; the private Referee's Desk remains on your computer. Setup reference: [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+## The journal
 
-## After a session
+The site runs on GitHub Pages from the root of main. The Referee’s Desk sends approved player information to journal.json. Only that file changes when an entry is published. Refresh the journal after the site deploys, or leave it open and it will check again while the tab is visible.
 
-1. In the private Referee's Desk, open **Player updates**.
-2. Add or edit player entries: session chronicles, known places, people, and leads. Write only what the players learned; use **Rumor** for unconfirmed information.
-3. Save entries as drafts, read them, then choose **Approve for players**. Save and approve the site details too. Add Ramiro's campaign character URL when available.
-4. Choose **Preview player site**. Only approved entries appear. Check the full preview, then **Export index.html**.
-5. Replace just the public repository's `index.html` with this export and commit the change. The guide and its assets stay in place across session updates. If your browser adds a number to the download's filename, rename it back to `index.html` first.
-6. Verify that deployment succeeded and the live site shows the new snapshot. Exporting alone does not publish anything.
+The journal contains a public introduction, optional next gathering and character link, and approved entries. Character sheets stay with their owners. The public page has no sign-in, editing or campaign backup storage. A withdrawn entry can remain in earlier public commits.
 
-Each export is the complete approved snapshot. An edited entry returns to draft and disappears from the next snapshot until it is approved again. The current live site stays unchanged until a new file is committed and deployed. Git history can restore an earlier published snapshot.
+For a local preview, serve this folder with a static HTTP server. The web rulebook and downloads work independently of the journal. The public repository contains only campaign material meant for players. Use the dated 0.9 sheets linked on the site. Older versioned PDFs remain available for previous links.
 
-## Keep the two sides separate
-
-- Character sheets and character stables stay with Ramiro's application. This site links to them; it does not store or synchronize them.
-- The referee's full campaign backup is private. It preserves drafts and approval state as well as the rest of the campaign. The player page is not a replacement for that backup.
-- The public rules folder contains the campaign's player edition and player handouts. Keep the referee edition, original setting books, book-page images, `offline-data.js`, and private campaign saves in the referee workspace.
-- Withdrawing an entry removes it from a future deployed page; it cannot undo what players have already read or downloaded. Previous commits may retain earlier public text.
-- The public page does not have player editing or shared write storage. The authoritative world state stays in the Desk, and players read the latest published snapshot.
+Blood and Silver is an independent production by the campaign table and is not affiliated with Esoteric Ludology. It is published under the Outcast Silver Raiders Third Party License. Outcast Silver Raiders is copyright Esoteric Ludology, LLC. [UnifrakturCook font license](OFL.txt).
