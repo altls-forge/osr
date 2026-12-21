@@ -1,6 +1,6 @@
 @font-face{font-family:Cook;src:url('UnifrakturCook-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
 :root{
- --paper:#f9f4e9;--ink:#241f19;--red:#932d21;--line:#cec3ae;--muted:#6b5f50;--teal:#27564d;--tint:#f1e9d8;--light:#fffaf1;
+ --paper:#e5e2dd;--ink:#241f19;--red:#932d21;--line:#bdb6ad;--muted:#5b554f;--teal:#27564d;--tint:#dad6d0;--light:#f0eeea;
  --serif:Georgia,'Times New Roman',serif;--sans:'Segoe UI',system-ui,sans-serif;
  --display:Cook,Georgia,serif;--gap:clamp(32px,5vw,80px);
 }
@@ -20,7 +20,7 @@ button,input,select{font:inherit;color:inherit}
 button{background:none;border:0;padding:0;cursor:pointer}
 a,button{touch-action:manipulation}
 [hidden]{display:none!important}
-::selection{background:#ecc6ad;color:#241b15}
+::selection{background:#debcac;color:#241b15}
 :focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 .skip{position:absolute;left:0;top:-100px;background:var(--light);padding:12px;z-index:10}
 .skip:focus{top:0}
@@ -56,7 +56,7 @@ small,.small{font-size:.86rem}
 .hero-copy h1{font-size:clamp(54px,5.55vw,75px);margin:13px 0 15px;overflow-wrap:anywhere;text-shadow:0 0 16px var(--paper),0 0 9px var(--paper)}
 .hero-copy p{font:1.24rem/1.48 var(--serif);max-width:min(360px,69%);color:#4d4439;white-space:pre-line;overflow-wrap:anywhere}
 .hero-copy .actions{margin-top:23px}
-#notice{display:flex;gap:20px;padding:17px 20px;border-bottom:1px solid var(--line);background:#eee4d1;font-size:.95rem;align-items:baseline}
+#notice{display:flex;gap:20px;padding:17px 20px;border-bottom:1px solid var(--line);background:var(--tint);font-size:.95rem;align-items:baseline}
 #notice span{white-space:pre-wrap;overflow-wrap:anywhere;flex:1}
 #notice strong{color:var(--red)}
 #notice a{margin-left:auto}
@@ -104,7 +104,7 @@ small,.small{font-size:.86rem}
 .note{font-size:.92rem;padding:10px 15px;border-left:2px solid var(--teal);background:#29584c0c;color:#3f4b42}
 .path .note{margin:14px 0 0}
 .path .btn{margin-top:12px}
-.copy{border:1px solid var(--line);background:#fffaf28c;padding:6px 10px;justify-content:space-between;border-radius:3px;font-size:.86rem}
+.copy{border:1px solid var(--line);background:var(--light);padding:6px 10px;justify-content:space-between;border-radius:3px;font-size:.86rem}
 code{font:.91rem Consolas,monospace;white-space:nowrap}
 .branches{margin:15px 0 12px 16px}
 .branch{position:relative;padding:8px 0 8px 22px}
@@ -180,7 +180,7 @@ pre{background:var(--tint);font:.91rem/1.55 Consolas,monospace;white-space:pre-w
 #hits a{gap:16px;padding:12px 8px;border-bottom:1px solid var(--line);font-size:1rem}
 #hits a>svg{margin-left:auto;align-self:center}
 #hits small{display:block;margin-top:4px;font-weight:400;overflow-wrap:anywhere}
-mark{background:#efd8a0;color:var(--ink)}
+mark{background:#e2bfaf;color:var(--ink)}
 #toast:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:12px 23px;background:var(--ink);color:white;border-radius:4px;z-index:5;font-size:.93rem}
 
 @media(max-width:1050px){
