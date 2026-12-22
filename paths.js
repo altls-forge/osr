@@ -84,7 +84,7 @@ window.BNS_PATHS = [
         page: 2,
         choices: [
           { when: 'CON of 0 or higher', then: 'Add CON to your roll. Divide those points among the six parts.' },
-          { when: 'Negative CON', then: 'Reduce chest HP by the penalty. If you used bnsnew, use the chest HP it shows. The penalty is already included. Spend rolled points to bring the chest to 1 first, then place the rest freely.' },
+          { when: 'Negative CON', then: 'Add your negative CON to chest HP only. Spend rolled points to bring the chest to 1 first, then place the rest freely.' },
           { when: 'After allocating', then: 'Copy each total to current and maximum HP. If the chest is still below 1, record a childhood death. Do not roll a replacement.' }
         ],
         note: 'With CON −2 and a roll of 3, the chest starts at −1. Two points bring it to 1. Place the last point anywhere.'
