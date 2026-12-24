@@ -10,10 +10,12 @@
 <link rel="icon" href="mark.svg">
 <link rel="preload" href="UnifrakturCook-Bold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="journal.css">
 
 <script defer src="chapters.js"></script>
 <script defer src="site.js"></script>
-<script defer src="journal.js"></script>
+<script defer src="journal-format.js"></script>
+<script defer src="journal.js?v=2"></script>
 </head>
 <body data-section="journal">
 <a class="skip" href="#main">Skip to content</a>
@@ -31,10 +33,13 @@
 <div id="notice" hidden></div>
 <div class="columns front">
  <section id="chronicle">
-  <div class="heading"><h2>Campaign journal</h2><span id="updated" class="micro"></span></div>
+  <div class="heading journal-head"><h2>Campaign journal</h2>
+   <label class="field"><i data-icon="search"></i><input id="journal-search" type="search" placeholder="Search the journal" aria-label="Search all journal entries"></label>
+  </div>
   <div id="filters" class="tabs" aria-label="Filter entries"></div>
   <p id="journal-status" role="status" class="small" hidden></p>
   <div id="entries"></div>
+  <span id="updated" class="micro"></span>
  </section>
  <aside id="quick" aria-label="At the table"></aside>
 </div>

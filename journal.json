@@ -1,9 +1,38 @@
 {
   "schema": 1,
-  "title": "The Mythic North",
-  "introduction": "The chronicle of our Outcast Silver Raiders campaign.",
+  "title": "Blood & Silver · Adventures in the Mythic North",
+  "introduction": "The chronicle of our Blood & Silver campaign.",
   "characterUrl": "",
-  "nextSession": "",
-  "updatedAt": "2026-12-10T03:49:55.973Z",
-  "entries": []
+  "nextSession": "Friday, January 1st. 8:00 pm",
+  "updatedAt": "2026-12-24T04:32:21.947Z",
+  "entries": [
+    {
+      "id": "dcf1e95f-44cb-48cc-9b17-5eaab9bfd934",
+      "kind": "lead",
+      "title": "Session 1 — Blood on the Road",
+      "body": "Beneath Old Debrooken\nRumor · Uninvestigated\n\nTravelers at the Drowned Lion speak of strange things lurking beneath the ruins of Old Debrooken. What lies below remains unknown.\nA Token for Debrooken Abbey\nLead · Open\n\nJane Luxton entrusted the outcasts with a token to present at Debrooken Abbey should they wish to pursue a potential commission. The group has yet to visit the abbey or accept the job.\nSomething in the Woodlands\nRumor · Uninvestigated\n\nTravelers warn against wandering the Koudloch Woodlands after nightfall. Rumors speak of something unnatural haunting these lands, though the nature of the threat remains unknown.\nThe Supply Cart\nCommission · Completed\n\nDerek and Jacobson hired the outcasts at the Drowned Lion to escort a supply cart to Pepin's Outpost. Despite the events along the road, the supplies were delivered successfully, earning the group 2,000 silver.",
+      "status": "Known"
+    },
+    {
+      "id": "6de955fd-36d4-4629-93c2-c19452f0ba87",
+      "kind": "person",
+      "title": "Session 1 — Blood on the Road",
+      "body": "Jane Luxton\nKnown · Alive\n\nThe proprietor of the Drowned Lion Inn. Jane maintains the neutrality of her establishment, providing food, lodging, and shelter to travelers of all kinds. The outcasts first met her at the beginning of their expedition.\nDerek\nKnown · Deceased\n\nA caravan guard who hired the outcasts to escort a supply cart to Pepin's Outpost. Slick discovered a note in Derek's possession instructing him to abandon the supplies in the woods before reaching the outpost.\n\nDerek was subsequently murdered by the outcasts. The reason behind his instructions remains unknown.\nJacobson\nKnown · Deceased\n\nA caravan guard and traveling companion of Derek. Together, they hired the outcasts to escort their supply cart to Pepin's Outpost.\n\nJacobson was murdered alongside Derek. It is unknown whether he was aware of Derek's instructions.\nMilton Horn\nKnown · Whereabouts unknown\n\nA mysterious wanderer encountered in the woodlands near the Koudloch. Milton inquired about recent deaths and appeared to know Derek.\n\nAfter being threatened by the outcasts, he fled into the woods. The nature of his relationship with Derek remains unknown.\nDarrell McIndoe\nKnown · Alive\n\nA member of Pepin's household whom the outcasts met upon reaching Pepin's Outpost. Little is known about him at present.\nPepin Tillerson\nKnown · Alive\n\nThe master of Pepin's Outpost, a woodland refuge along the route to Debrooken Abbey. The outcasts are currently spending a week at his establishment.",
+      "status": "Known"
+    },
+    {
+      "id": "b445f18b-e2a5-4051-89fd-fa4dfde704a9",
+      "kind": "place",
+      "title": "Session 1 — Blood on the Road",
+      "body": "The Drowned Lion Inn\nKnown · Visited\n\nA fortified roadside inn run by Jane Luxton. It serves as neutral ground for travelers and is a useful place to find employment, exchange rumors, and seek lodging. The outcasts began their first expedition here.\nPepin's Outpost\nKnown · Visited\n\nA woodland waystation along the route between the Drowned Lion Inn and Debrooken Abbey. The outcasts delivered a supply cart here and are currently spending the week at the outpost.\nThe Koudloch Woodlands\nKnown · Partially explored\n\nThe thick woodlands surrounding the Koudloch. While traveling through these woods, the outcasts encountered Southron infantry, discovered a mysteriously mutilated corpse, and crossed paths with Milton Horn.\nDebrooken Abbey\nKnown · Unvisited\n\nAn abbey located beyond Pepin's Outpost. The outcasts heard rumors concerning the abbey while staying at the Drowned Lion but have yet to visit it themselves.",
+      "status": "Known"
+    },
+    {
+      "id": "1d3092bb-209f-4af7-ad79-874234141ba2",
+      "kind": "recap",
+      "title": "Session 1 — Blood on the Road",
+      "body": "The outcasts began their journey at the Drowned Lion Inn, accepting a commission from Derek and Jacobson to escort a supply cart to Pepin's Outpost. After repelling a group of Southron infantrymen, Slick discovered a note instructing Derek to abandon the supplies in the woods. The outcasts betrayed and murdered both guards before continuing their journey. Along the woodland trail, they discovered a mutilated corpse and encountered a mysterious wanderer named Milton Horn, who appeared to know Derek. Upon reaching Pepin's Outpost, Javier Asrahan explained the guards' absence as the result of an attack on the caravan. The group received 2,000 silver for completing the delivery and settled in for a week at the outpost.",
+      "status": "Known"
+    }
+  ]
 }

@@ -1,0 +1,101 @@
+/* Campaign journal. The chronicle is for continuous reading, the other pages for lookup. */
+.hero-copy.long h1 span {display:block;font:600 .85rem/1.4 var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:9px}
+.hero-copy.long h1 {text-wrap:balance}
+.journal-head .field {margin:0; padding:7px 11px; max-width:100%; color:var(--muted)}
+.journal-head .field input {width:12rem; font-size:.92rem; color:var(--ink)}
+.journal-head .field svg {width:16px}
+#filters {display:flex; gap:clamp(12px,2vw,32px); justify-content:flex-start}
+#filters button {display:flex; align-items:baseline; gap:.45em; white-space:nowrap}
+#filters button span {font:600 .8em var(--sans);font-variant-numeric:tabular-nums;opacity:.83}
+#updated {display:block; margin-top:22px; font-size:.65rem}
+#loose-ends {margin-bottom:34px; border-top:2px solid var(--red);border-bottom:1px solid var(--line)}
+#loose-ends h2 {font-size:1.43rem; padding:14px 0}
+#loose-ends .thread {display:flex;justify-content:space-between;gap:18px;align-items:baseline;
+  border-top:1px solid var(--line);color:var(--ink);padding:12px 0;text-decoration:none;overflow-wrap:anywhere}
+#loose-ends .thread:hover {color:var(--red)}
+#loose-ends .thread span {font:600 1.07rem/1.4 var(--serif)}
+#loose-ends .thread small {color:var(--red);font-size:.73rem;letter-spacing:.04em;font-weight:600}
+#loose-ends .heading .link {font-size:.84rem;gap:5px}
+#entries {overflow-wrap:anywhere}
+#entries :target{scroll-margin-top:16px}
+#entries article:target h3,#entries section:target .record-info{color:var(--red)}
+#entries .permalink{display:inline-flex;align-items:center;justify-content:center;min-width:28px;min-height:28px;margin-left:auto}
+#entries .permalink:hover {color:var(--red)}
+#entries .story{padding-top:22px}
+#entries .story h3 {font:700 clamp(1.85rem,2.8vw,2.45rem)/1.14 var(--serif);margin:6px 0 14px;letter-spacing:-.025em}
+.journal-text {font:1.11rem/1.62 var(--serif);color:#322a24}
+.story .journal-text {font-size:clamp(1.12rem,1.47vw,1.25rem);line-height:1.7;max-width:70ch}
+#entries .journal-text p {white-space:normal;font:inherit}
+.story .journal-text>p:first-child::first-letter{float:left;font:700 3.5em/.8 var(--display);margin:.105em 8px 0 0;color:var(--red)}
+#entries .journal-text>*+*{margin-top:.77em}
+.journal-text h4,.journal-text h5 {font:bold 1.2em/1.35 var(--serif);margin:1em 0 0}
+.journal-text h5{font-size:1.05em}
+.journal-text .watch{font:650 .94rem/1.42 var(--sans);color:var(--red);border-top:1px solid var(--line);padding-top:1.1em}
+.journal-text blockquote{margin-inline:0;font-style:italic;border-left:3px solid var(--red);padding:4px 0 4px 20px}
+.journal-text hr{border:0;border-top:1px solid var(--line)}
+.journal-text ul,.journal-text ol{padding-left:1.4em;margin-bottom:0}
+.journal-text li::marker{color:var(--red)}
+.journal-text code{font-size:.85em;background:var(--tint);padding:2px 4px;border-radius:2px}
+.journal-text .xref {text-decoration:underline dotted #ac8b7b 1px;text-underline-offset:.2em;color:inherit}
+.journal-text .xref:is(:hover,:focus){color:var(--red);text-decoration-style:solid}
+.prologue{border-bottom:1px solid var(--line);padding:16px 0}
+.prologue summary,.sightings summary{font:600 .91rem var(--sans);color:var(--red);cursor:pointer}
+.prologue .opening{padding-bottom:10px}
+.facets,.search-info{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;padding:15px 0 2px;font-size:.84rem;color:var(--muted)}
+.facets button {border-bottom:1px solid transparent;padding:3px 0}
+.facets button[aria-pressed=true],.facets button:hover {color:var(--red);border-color:var(--red)}
+.search-info {justify-content:space-between}
+.reference {display:flex;gap:20px;padding:25px 0;border-bottom:1px solid var(--line)}
+.ref-copy {flex:1;min-width:0}
+.ref-name,.record-info {display:flex;align-items:center;gap:10px}
+.ref-name h3 {font-size:1.5rem}
+.record-info {margin-top:6px;flex-wrap:wrap;gap:2px 12px;font:650 .77rem/1.5 var(--sans);letter-spacing:.025em;color:var(--red)}
+.from-story {border-left:1px solid var(--line);padding-left:12px;font-weight:450;letter-spacing:0}
+.from-story a,.from-story {color:var(--muted)}
+.from-story a:hover{color:var(--red)}
+.record-info+.journal-text {margin-top:10px}
+.active .record-info {color:var(--teal)}
+.past .record-info {color:var(--muted)}
+.initial {flex:0 0 44px;height:52px;display:grid;place-items:center;background:var(--red);color:var(--light);font:700 2.1rem/1 var(--display);clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%);padding-bottom:8px}
+.past .initial {background:var(--muted)}
+.unknown .initial{background:#71502e}
+.pin {color:var(--red);flex-shrink:0}
+.place.active .pin {color:var(--teal)}
+.place{position:relative}
+.place:not(:last-child):after {content:'';position:absolute;left:12px;top:64px;bottom:6px;border-left:1px dashed #ae9f8d}
+.lead-group>h3,#entries .result-section {color:var(--red);margin:26px 0 0;font-size:.77rem;letter-spacing:.105em;text-transform:uppercase;font-family:var(--sans)}
+.lead-group .lead{margin:16px 0 0;background:var(--light);padding:16px 20px;border-left:3px solid var(--red);border-bottom:none}
+.lead-group .lead.active{border-left-color:var(--teal)}
+.lead-group .lead.past{background:transparent;border-left-color:var(--line)}
+.sightings summary{margin-top:14px}
+.sightings section{border-left:1px solid var(--line);margin-top:16px;padding-left:15px}
+@media (max-width:1040px){
+  #filters{gap:18px}
+  #filters button{font-size:.88rem}
+  #loose-ends h2{font-size:1.19rem}
+  #loose-ends .thread{gap:10px}
+}
+@media (max-width:740px){
+  .journal-head .field{width:100%;margin-top:6px}
+  .journal-head .field input{width:100%;font-size:1rem}
+  #filters {gap:10px;justify-content:space-between}
+  #filters button {font-size:.84rem;gap:.3em}
+  #loose-ends h2{font-size:1.4rem}
+  .reference {gap:12px;padding:20px 0}
+  .lead-group .lead{padding:15px}
+  .initial{flex-basis:33px;height:41px;font-size:1.64rem}
+  .ref-name h3{font-size:1.32rem}
+  .facets{gap:6px 14px}
+  #notice{flex-wrap:wrap;gap:4px 12px;padding:12px 0;background:transparent}
+  #notice span{flex:auto}
+}
+@media(max-width:455px){
+  #filters button span{display:none}
+  #filters button {font-size:clamp(.72rem,3.42vw,.84rem)}
+  #filters{gap:5px}
+}
+@media print {
+  .journal-head .field,#filters,.permalink,.facets,.search-info {display:none!important}
+  .reference{break-inside:avoid}
+  .journal-text .xref{color:inherit;text-decoration:none}
+}

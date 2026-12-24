@@ -2,7 +2,7 @@
 
 [Open the campaign](https://altls-forge.github.io/osr/) · [Start here](https://altls-forge.github.io/osr/start.html) · [Player rulebook](https://altls-forge.github.io/osr/rules.html) · [Sheets and tools](https://altls-forge.github.io/osr/tools.html)
 
-The Lucksmith’s campaign in the Mythic North. The Drowned Lion opens the journal. Sessions, people, places and leads appear as the party learns about them.
+The Lucksmith’s campaign in the Mythic North. Read session chronicles, look up people and places, and check open leads as the party explores the North.
 
 ## Before the first expedition
 
@@ -20,6 +20,8 @@ Roll your class Hit die at every level and keep the four highest rolls. Use a se
 The site runs on GitHub Pages from the root of main. The Referee’s Desk sends approved player information to journal.json. Only that file changes when an entry is published. Refresh the journal after the site deploys, or leave it open and it will check again while the tab is visible.
 
 The journal contains a public introduction, optional next gathering and character link, and approved entries. Character sheets stay with their owners. The public page has no sign-in, editing or campaign backup storage. A withdrawn entry can remain in earlier public commits.
+
+The chronicle links names to the people and places the party knows. The journal search covers every category. You can filter people by status and places by how far you have explored them. Each entry has a direct link. The leads page groups open jobs, rumors and completed work.
 
 For a local preview, serve this folder with a static HTTP server. The web rulebook and downloads work independently of the journal. The public repository contains only campaign material meant for players. Use the dated 0.9 sheets linked on the site. Older versioned PDFs remain available for previous links.
 
