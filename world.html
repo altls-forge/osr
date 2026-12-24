@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e5e2dd">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Explore the territory discovered by the outcasts in the Mythic North. Revisit an expedition or find the party's last recorded position.">
+<title>World map · Blood and Silver</title>
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="UnifrakturCook-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="world.css">
+<script defer src="chapters.js"></script>
+<script defer src="site.js"></script>
+<script defer src="journal-format.js"></script>
+<script defer src="world.js"></script>
+</head>
+<body data-section="world">
+<a class="skip" href="#main">Skip to content</a>
+<header id="mast"></header>
+<main class="wrap" id="main">
+  <header class="world-title">
+    <div><div class="eyebrow flourish">World map</div><h1>The Mythic North</h1></div>
+    <div id="history" hidden>
+      <label for="expedition" class="micro">Expedition history</label>
+      <div class="history-controls">
+        <button id="earlier" aria-label="Previous expedition" title="Previous expedition"><i data-icon="back"></i></button>
+        <select id="expedition"></select>
+        <button id="later" aria-label="Next expedition" title="Next expedition"><i data-icon="arrow"></i></button>
+        <button id="latest">Latest</button>
+      </div>
+    </div>
+  </header>
+  <noscript>Turn on JavaScript to explore the map or <a href="index.html">open the journal</a>.</noscript>
+  <p id="map-notice" role="status" class="small">Unrolling the map…</p>
+  <div id="atlas" hidden>
+    <section class="cartography" aria-label="Discovered territory">
+      <div class="map-tools">
+        <button id="party" title="Center on the party">
+          <svg viewBox="0 0 24 28" height="21" width="18" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 28C8 22 1 16 1 11a11 11 0 1 1 22 0c0 5-7 11-11 17ZM12 7a4 4 0 1 0 0 8 4 4 0 1 0 0-8Z"/></svg>
+          <span>Party <b id="party-hex"></b></span>
+        </button>
+        <button id="camp" title="Center on camp" hidden>
+          <svg viewBox="0 0 24 22" height="20" width="20" aria-hidden="true"><path fill="currentColor" d="m10 1 2 3 2-3 2 1-3 4 11 15H16L12 13 8 21H0L11 6 8 2Z"/></svg>
+          <span>Camp <b id="camp-hex"></b></span>
+        </button>
+        <div class="map-zoom">
+          <button id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+          <button id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+          <button id="fit" aria-label="Fit all discovered hexes" title="Fit all discovered hexes">
+            <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 7V2h5m6 0h5v5M2 13v5h5m6 0h5v-5"/></svg>
+            <span>Fit</span>
+          </button>
+        </div>
+      </div>
+      <div id="map-frame">
+        <svg xmlns="http://www.w3.org/2000/svg" id="terrain" role="group" aria-label="Map of the party’s discoveries" aria-describedby="map-instructions" tabindex="0">
+          <defs>
+            <pattern id="fog" patternUnits="userSpaceOnUse" width="134.994" height="77.688">
+              <path d="M-22.499 0H22.499L44.998 38.844 22.499 77.688H-22.499M44.998 38.844H89.996L112.495 0H157.493M89.996 38.844 112.495 77.688H157.493" fill="none" stroke="#7b674f" stroke-width=".8" vector-effect="non-scaling-stroke"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#fog)" opacity=".17"/>
+          <g id="land"></g>
+          <g id="symbols" pointer-events="none" aria-hidden="true"></g>
+        </svg>
+        <svg class="windrose" viewBox="-32 -44 64 76" width="68" height="81" fill="none" stroke="currentColor" aria-hidden="true">
+          <text y="-34" text-anchor="middle" fill="currentColor" stroke="none" font-family="Georgia,serif" font-size="11" font-weight="bold">N</text>
+          <circle r="18"/><circle r="21" stroke-dasharray="1 2"/>
+          <path stroke-width=".75" d="M-16-16 0-5 16-16 5 0 16 16 0 5-16 16-5 0Z"/>
+          <path fill="#e2d7c2" d="M0-31 5-5 30 0 5 5 0 29-5 5-30 0-5-5Z"/>
+          <path fill="currentColor" d="M0 0V-31L5-5ZM0 0H30L5 5ZM0 0V29L-5 5ZM0 0H-30L-5-5Z"/>
+          <circle r="3" fill="#922f24" stroke-width="0"/>
+        </svg>
+        <div id="scale"><span></span>2 miles</div>
+        <div id="hover-hex" hidden></div>
+      </div>
+      <div class="map-caption">
+        <div id="hex-total"></div>
+        <button id="discoveries" aria-pressed="false" hidden></button>
+      </div>
+      <p id="map-instructions" class="small">Drag to pan. Scroll or pinch to zoom. Select a named hex to read its journal entry.
+        <span>Use arrow keys to pan, + and − to zoom, and Home to fit.</span></p>
+    </section>
+    <aside id="fieldbook" aria-label="Expedition notes">
+      <section class="expedition-note" aria-live="polite">
+        <div class="eyebrow" id="selected-session"></div>
+        <h2 id="expedition-title"></h2>
+        <p id="map-date"></p>
+        <p class="small" id="map-clock"></p>
+        <a class="link" id="chronicle-link" hidden><i data-icon="quill"></i> Read the chronicle <i data-icon="arrow"></i></a>
+      </section>
+      <section class="place-index" id="known">
+        <h2>Mapped places</h2>
+        <div id="discovered"></div>
+      </section>
+      <section class="place-index" id="unmapped" hidden>
+        <h2>Beyond the map</h2>
+        <p class="small">Known to the party, with no marked hex.</p>
+        <div id="references"></div>
+      </section>
+    </aside>
+  </div>
+</main>
+<footer id="foot" class="wrap"></footer>
+</body>
+</html>

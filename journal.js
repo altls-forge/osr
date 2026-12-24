@@ -77,10 +77,18 @@ function prepare(entries) {
         <small>${esc(e.status.split('·')[0].trim())}</small></a>`).join('')}`;
 }
 
+function mapLink(e) {
+  if(e.kind==='recap'){
+    const n = /^session\s+(\d+)\b/i.exec(e.title)?.[1];
+    return n ? `<a class="story-map" href="world.html#session-${Number(n)}">Session map ${icon('arrow',15)}</a>` : '';
+  }
+  return e.kind==='place' && /^visited$/i.test(label(e))
+    ? `<a class="place-map" href="world.html#place-${esc(encodeURIComponent(e.id))}">View on map ${icon('arrow',14)}</a>` : '';
+}
 function story(e) {
   const title = e.title.match(/^(session\s+\d+)\s*[—–:\-·]\s*(.+)$/i);
   return `<article class="entry story" id="${esc(entryId(e))}">
-    <div class="eyebrow">${icon('quill',17)} ${esc(title?.[1] || 'Session chronicle') }${e.status==='Known'?'':' · '+esc(e.status)} ${permalink(e)}</div>
+    <div class="eyebrow">${icon('quill',17)} ${esc(title?.[1] || 'Session chronicle') }${e.status==='Known'?'':' · '+esc(e.status)} ${mapLink(e)} ${permalink(e)}</div>
     <h3>${esc(title?.[2] || e.title)}</h3>
     <div class="journal-text" data-record="${esc(e.id)}">${JournalFormat.markdown(e.body)}</div>
     </article>`;
@@ -103,7 +111,7 @@ function reference(e) {
        <div class="journal-text" data-record="${esc(old.id)}">${JournalFormat.markdown(old.body)}</div></section>`).join('')}</details>` : '';
   return `<article class="reference ${e.kind} ${shade}" id="${esc(entryId(e))}">${stamp}<div class="ref-copy">
     <div class="ref-name"><h3>${esc(e.title)}</h3>${permalink(e)}</div>
-    <div class="record-info"><span>${esc(e.status)}</span> ${source(e)}</div>
+    <div class="record-info"><span>${esc(e.status)}</span> ${source(e)} ${mapLink(e)}</div>
     <div class="journal-text" data-record="${esc(e.id)}">${JournalFormat.markdown(e.body)}</div>${previous}
     </div></article>`;
 }

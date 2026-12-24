@@ -1,6 +1,6 @@
 # Blood and Silver 0.9
 
-[Open the campaign](https://altls-forge.github.io/osr/) · [Start here](https://altls-forge.github.io/osr/start.html) · [Player rulebook](https://altls-forge.github.io/osr/rules.html) · [Sheets and tools](https://altls-forge.github.io/osr/tools.html)
+[Open the campaign](https://altls-forge.github.io/osr/) · [World map](https://altls-forge.github.io/osr/world.html) · [Start here](https://altls-forge.github.io/osr/start.html) · [Player rulebook](https://altls-forge.github.io/osr/rules.html) · [Sheets and tools](https://altls-forge.github.io/osr/tools.html)
 
 The Lucksmith’s campaign in the Mythic North. Read session chronicles, look up people and places, and check open leads as the party explores the North.
 
@@ -15,9 +15,11 @@ The Lucksmith’s campaign in the Mythic North. Read session chronicles, look up
 
 Roll your class Hit die at every level and keep the four highest rolls. Use a separate CON box at character levels 1, 3, 5, 7 and 9. The guides can [check your starting HP](https://altls-forge.github.io/osr/start.html#character-3), [work out an HP gain or loss](https://altls-forge.github.io/osr/start.html#level-4) and [update filled boxes after training](https://altls-forge.github.io/osr/start.html#level-5).
 
-## The journal
+## The expedition map and journal
 
 The site runs on GitHub Pages from the root of main. The Referee’s Desk sends approved player information to journal.json. Only that file changes when an entry is published. Refresh the journal after the site deploys, or leave it open and it will check again while the tab is visible.
+
+Open the [world map](https://altls-forge.github.io/osr/world.html) and choose a session to see the land discovered by then. Highlight new hexes or center on the party. Select a named place to read its journal entry. A place known only by rumor has no marker.
 
 The journal contains a public introduction, optional next gathering and character link, and approved entries. Character sheets stay with their owners. The public page has no sign-in, editing or campaign backup storage. A withdrawn entry can remain in earlier public commits.
 

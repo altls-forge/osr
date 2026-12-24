@@ -99,3 +99,9 @@
   .reference{break-inside:avoid}
   .journal-text .xref{color:inherit;text-decoration:none}
 }
+
+.story-map,.place-map{display:inline-flex;align-items:center;gap:.4em;color:var(--red);text-decoration:none;font:600 .84rem var(--sans);letter-spacing:0;text-transform:none}
+.story-map{margin-left:auto}
+#entries .story-map+.permalink{margin-left:0}
+.story .eyebrow{flex-wrap:wrap}
+.story-map:hover,.place-map:hover{text-decoration:underline}

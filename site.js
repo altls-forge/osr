@@ -30,7 +30,7 @@ function quickNav(){
 }
 const section = document.body.dataset.section;
 $('#mast').innerHTML=`<div class="wrap mast"><a class="brand" href="index.html"><img src="mark.svg" width="35" height="44" alt="">Blood and Silver</a><nav aria-label="Main">${[
- ['journal','index','Journal'],['guide','start','Player guides'],['rules','rules','Rulebook'],['tools','tools','Sheets & tools']
+ ['journal','index','Journal'],['world','world','World map'],['guide','start','Player guides'],['rules','rules','Rulebook'],['tools','tools','Sheets & tools']
 ].map(([id,path,label])=>`<a href="${path}.html" ${id===section?'aria-current="page"':''}>${label}</a>`).join('')}</nav>
 <button id="open-search" aria-label="Search rules" aria-haspopup="dialog">${icon('search',17)}<span>Search rules</span><kbd>/</kbd></button></div>`;
 $('#foot').innerHTML=`<div class="footmark"><span>The Lucksmith</span><span>Blood and Silver &nbsp; / &nbsp; 0.9</span><a href="#mast">Back to top ↑</a></div>

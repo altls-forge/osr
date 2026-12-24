@@ -310,3 +310,26 @@ mark{background:#e2bfaf;color:var(--ink)}
  .hero-copy.long h1{font-size:2.4rem}
  .folio .rule-scroll{scrollbar-width:thin}
 }
+
+/* The map sits alongside the journal at every screen size. */
+@media(min-width:901px) and (max-width:1180px){
+ .mast nav{gap:clamp(13px,1.6vw,19px)}
+ .mast nav a{font-size:.88rem}
+ #open-search kbd{display:none}
+}
+@media(min-width:901px) and (max-width:1000px){
+ #open-search span{display:none}
+}
+@media(max-width:900px){
+ .mast nav{max-width:none;gap:10px;align-items:stretch}
+ .mast nav a{justify-content:center;line-height:1.25}
+}
+@media(max-width:568px){
+ .mast nav{gap:0 10px;justify-content:flex-start;overflow-x:auto;scrollbar-width:thin}
+ .mast nav a{flex-shrink:0;font-size:.8rem;text-align:center;min-height:43px}
+ .mast nav a[aria-current]:after{bottom:0}
+}
+@media(max-width:460px){
+ .mast nav{display:grid;grid-template-columns:repeat(5,auto);gap:0 7px;justify-content:space-between}
+ .mast nav a{font-size:clamp(.71rem,3.05vw,.8rem);line-height:1.18;max-width:15.7vw}
+}
